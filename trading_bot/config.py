@@ -192,7 +192,7 @@ class Config:
 
     timezone: str = "Europe/Paris"
     # adresse du site (boutons « Graphique » et « Simulation » sous les messages Telegram ; vide = pas de boutons)
-    site_url: str = "https://yxnisse7.github.io/Trading-Bot/"
+    site_url: str = "https://albertino-bit.github.io/Trading-Bot/"
     log_level: str = "INFO"
 
     def asset(self, key: str) -> AssetConfig:

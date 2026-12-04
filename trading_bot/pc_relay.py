@@ -31,7 +31,7 @@ from .notify import _telegram, chat_key, telegram_chat_ids
 
 log = logging.getLogger("pc_relay")
 
-REPO = "Yxnisse7/Trading-Bot"
+REPO = "albertino-bit/Trading-Bot"
 BEAT = 60
 DEMO_MAX = 44000       # octets : taille maximale de PC_DEMO (GitHub accepte 48 Ko)
 DEMO_EVERY = 60        # s : état du démo (PC_DEMO) pour la page « Démo MT5 » du site

@@ -352,7 +352,7 @@
   }
 
   // ------------------------------------------------------------------ GitHub : jeton du navigateur
-  const GH_DEFAULT = { owner: "Yxnisse7", repo: "Trading-Bot" };
+  const GH_DEFAULT = { owner: "albertino-bit", repo: "Trading-Bot" };
   function ghSettings() {
     const owner = (store.get("tb-gh-owner") || "").trim(), repo = (store.get("tb-gh-repo") || "").trim(), token = (store.get("tb-gh-token") || "").trim();
     return owner && repo && token ? { owner, repo, token } : null;

@@ -34,7 +34,7 @@ log = logging.getLogger("mt5_bot")
 
 ASSET = "nasdaq"
 STRAT = "bot"
-RAW = "https://raw.githubusercontent.com/Yxnisse7/Trading-Bot/main/data/{name}"
+RAW = "https://raw.githubusercontent.com/albertino-bit/Trading-Bot/main/data/{name}"
 SHARED = ("adjustments.json", "drift.json", "macro_calendar.json", "calendar_cache.json")  # relus sur GitHub
 REFRESH = 3600                                                         # s entre deux relectures de ces réglages
 KEEP = 3 * 86400                     # s : trades du PC publiés pour GitHub (variable PC_TRADES, résumé du soir)

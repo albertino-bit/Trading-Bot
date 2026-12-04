@@ -21,7 +21,7 @@ from .engine import Engine
 
 log = logging.getLogger(__name__)
 
-RAW = "https://raw.githubusercontent.com/Yxnisse7/Trading-Bot/main/docs/"
+RAW = "https://raw.githubusercontent.com/albertino-bit/Trading-Bot/main/docs/"
 _raw_cache: dict[str, tuple[float, bytes]] = {}
 
 

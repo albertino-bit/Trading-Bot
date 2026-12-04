@@ -1246,8 +1246,8 @@ class Engine:
         "Elle est réservée au propriétaire du bot. Un mode invité viendra l'empêcher ; "
         "en attendant, tapez /balance seul pour consulter, jamais avec un montant.\n"
         "\n"
-        "📊 Tableau de bord : https://yxnisse7.github.io/Trading-Bot/\n"
-        "💼 Simulation de compte : https://yxnisse7.github.io/Trading-Bot/portfolio.html"
+        "📊 Tableau de bord : https://albertino-bit.github.io/Trading-Bot/\n"
+        "💼 Simulation de compte : https://albertino-bit.github.io/Trading-Bot/portfolio.html"
     )
 
     def help_text(self) -> str:

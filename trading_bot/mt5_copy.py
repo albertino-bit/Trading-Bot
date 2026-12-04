@@ -49,8 +49,8 @@ EVERY = 30
 SYMBOLS = {"gold": "XAUUSD+", "nasdaq": "NAS100", "sp500": "SP500", "bitcoin": "BTCUSD", "ethereum": "ETHUSD",
            "oil": "CL-OIL", "euro": "EURUSD"}
 # Lu directement dans le dépôt (pas le site) : disponible dès la sauvegarde du bot, sans attendre la mise en ligne
-SITE = "https://raw.githubusercontent.com/Yxnisse7/Trading-Bot/main/docs/live/{asset}.json"
-LAB = "https://raw.githubusercontent.com/Yxnisse7/Trading-Bot/main/data/lab_shadow.json"
+SITE = "https://raw.githubusercontent.com/albertino-bit/Trading-Bot/main/docs/live/{asset}.json"
+LAB = "https://raw.githubusercontent.com/albertino-bit/Trading-Bot/main/data/lab_shadow.json"
 LAB_TARGET_R = {"creux_repris_15m": 3.0}
 
 
