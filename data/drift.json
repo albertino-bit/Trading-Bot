@@ -1,0 +1,109 @@
+{
+  "updated_at": "2026-12-04T00:42:44Z",
+  "cells": {
+    "donchian_1h:bitcoin": {
+      "n": 4,
+      "cum_r": -3.4485,
+      "dd_r": 3.4485,
+      "ref_n": 511,
+      "ref_mean_r": 0.0728,
+      "cum_pct": 0.0944,
+      "dd_pct": 0.9048,
+      "status": "trop tôt",
+      "band": {
+        "cum_p5": -3.725,
+        "cum_p50": -0.77,
+        "cum_p95": 8.105,
+        "dd_p95": 3.736
+      },
+      "label": "Donchian 1 h · Bitcoin",
+      "ref_period": [
+        "2024-10-01",
+        "2026-10-03"
+      ],
+      "since_status": "2026-12-04T00:42:44Z"
+    },
+    "donchian_1h:gold": {
+      "n": 5,
+      "cum_r": -3.2303,
+      "dd_r": 3.2303,
+      "ref_n": 313,
+      "ref_mean_r": 0.1519,
+      "cum_pct": 0.1196,
+      "dd_pct": 0.799,
+      "status": "dans la norme",
+      "band": {
+        "cum_p5": -4.259,
+        "cum_p50": 0.077,
+        "cum_p95": 9.55,
+        "dd_p95": 4.459
+      },
+      "label": "Donchian 1 h · or",
+      "ref_period": [
+        "2024-09-22",
+        "2026-10-02"
+      ],
+      "since_status": "2026-12-04T00:42:44Z"
+    },
+    "donchian_day:gold": {
+      "n": 8,
+      "cum_r": -3.2159,
+      "dd_r": 4.7881,
+      "ref_n": 482,
+      "ref_mean_r": 0.0882,
+      "cum_pct": 0.0966,
+      "dd_pct": 0.949,
+      "status": "dans la norme",
+      "band": {
+        "cum_p5": -4.183,
+        "cum_p50": 0.409,
+        "cum_p95": 6.438,
+        "dd_p95": 4.796
+      },
+      "label": "Donchian fermé chaque soir · or",
+      "ref_period": [
+        "2024-09-22",
+        "2026-10-02"
+      ],
+      "since_status": "2026-12-04T00:42:44Z"
+    },
+    "creux_repris_15m:nasdaq": {
+      "n": 6,
+      "cum_r": 0.6493,
+      "dd_r": 2.0295,
+      "ref_n": 661,
+      "ref_mean_r": 0.0933,
+      "cum_pct": 0.5328,
+      "dd_pct": 0.2138,
+      "status": "dans la norme",
+      "band": {
+        "cum_p5": -5.802,
+        "cum_p50": 0.173,
+        "cum_p95": 7.267,
+        "dd_p95": 5.802
+      },
+      "label": "creux_repris_15m:nasdaq",
+      "ref_period": [
+        "2024-09-23",
+        "2026-10-04"
+      ],
+      "since_status": "2026-12-04T00:42:44Z"
+    },
+    "horizon_3h_gold": {
+      "n": 0,
+      "cum_r": 0,
+      "dd_r": 0.0,
+      "ref_n": 694,
+      "ref_mean_r": 0.0963,
+      "status": "trop tôt",
+      "cum_pct": null,
+      "dd_pct": null,
+      "label": "Horizon 3 h · or",
+      "ref_period": [
+        "2024-09-24",
+        "2026-09-30"
+      ],
+      "since_status": "2026-12-04T00:42:44Z"
+    }
+  }
+}
