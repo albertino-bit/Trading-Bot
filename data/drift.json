@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:35:05Z",
+  "updated_at": "2026-12-04T21:39:27Z",
   "cells": {
     "donchian_1h:bitcoin": {
       "n": 4,
@@ -24,19 +24,19 @@
       "since_status": "2026-12-04T00:42:44Z"
     },
     "donchian_1h:gold": {
-      "n": 6,
-      "cum_r": -2.2775,
-      "dd_r": 3.2303,
+      "n": 7,
+      "cum_r": -3.2838,
+      "dd_r": 3.2838,
       "ref_n": 313,
       "ref_mean_r": 0.1519,
-      "cum_pct": 0.2384,
-      "dd_pct": 0.7192,
+      "cum_pct": 0.1562,
+      "dd_pct": 0.6528,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -4.45,
-        "cum_p50": 0.013,
-        "cum_p95": 9.909,
-        "dd_p95": 5.044
+        "cum_p5": -4.904,
+        "cum_p50": 0.353,
+        "cum_p95": 10.807,
+        "dd_p95": 5.513
       },
       "label": "Donchian 1 h · or",
       "ref_period": [
@@ -46,19 +46,19 @@
       "since_status": "2026-12-04T00:42:44Z"
     },
     "donchian_day:gold": {
-      "n": 8,
-      "cum_r": -3.2159,
+      "n": 10,
+      "cum_r": -4.1847,
       "dd_r": 4.7881,
       "ref_n": 482,
       "ref_mean_r": 0.0882,
-      "cum_pct": 0.0966,
-      "dd_pct": 0.949,
+      "cum_pct": 0.063,
+      "dd_pct": 0.911,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -4.183,
-        "cum_p50": 0.409,
-        "cum_p95": 6.438,
-        "dd_p95": 4.796
+        "cum_p5": -4.497,
+        "cum_p50": 0.623,
+        "cum_p95": 7.015,
+        "dd_p95": 5.372
       },
       "label": "Donchian fermé chaque soir · or",
       "ref_period": [
@@ -68,19 +68,19 @@
       "since_status": "2026-12-04T00:42:44Z"
     },
     "creux_repris_15m:nasdaq": {
-      "n": 8,
-      "cum_r": -1.3851,
-      "dd_r": 4.0639,
+      "n": 9,
+      "cum_r": -2.3957,
+      "dd_r": 5.0745,
       "ref_n": 661,
       "ref_mean_r": 0.0933,
-      "cum_pct": 0.3284,
-      "dd_pct": 0.6116,
+      "cum_pct": 0.2662,
+      "dd_pct": 0.7324,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -6.502,
-        "cum_p50": 0.475,
-        "cum_p95": 8.519,
-        "dd_p95": 6.971
+        "cum_p5": -6.756,
+        "cum_p50": 0.585,
+        "cum_p95": 9.22,
+        "dd_p95": 7.54
       },
       "label": "creux_repris_15m:nasdaq",
       "ref_period": [
