@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:42:44Z",
+  "updated_at": "2026-12-04T13:35:05Z",
   "cells": {
     "donchian_1h:bitcoin": {
       "n": 4,
@@ -24,19 +24,19 @@
       "since_status": "2026-12-04T00:42:44Z"
     },
     "donchian_1h:gold": {
-      "n": 5,
-      "cum_r": -3.2303,
+      "n": 6,
+      "cum_r": -2.2775,
       "dd_r": 3.2303,
       "ref_n": 313,
       "ref_mean_r": 0.1519,
-      "cum_pct": 0.1196,
-      "dd_pct": 0.799,
+      "cum_pct": 0.2384,
+      "dd_pct": 0.7192,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -4.259,
-        "cum_p50": 0.077,
-        "cum_p95": 9.55,
-        "dd_p95": 4.459
+        "cum_p5": -4.45,
+        "cum_p50": 0.013,
+        "cum_p95": 9.909,
+        "dd_p95": 5.044
       },
       "label": "Donchian 1 h · or",
       "ref_period": [
@@ -68,19 +68,19 @@
       "since_status": "2026-12-04T00:42:44Z"
     },
     "creux_repris_15m:nasdaq": {
-      "n": 6,
-      "cum_r": 0.6493,
-      "dd_r": 2.0295,
+      "n": 8,
+      "cum_r": -1.3851,
+      "dd_r": 4.0639,
       "ref_n": 661,
       "ref_mean_r": 0.0933,
-      "cum_pct": 0.5328,
-      "dd_pct": 0.2138,
+      "cum_pct": 0.3284,
+      "dd_pct": 0.6116,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -5.802,
-        "cum_p50": 0.173,
-        "cum_p95": 7.267,
-        "dd_p95": 5.802
+        "cum_p5": -6.502,
+        "cum_p50": 0.475,
+        "cum_p95": 8.519,
+        "dd_p95": 6.971
       },
       "label": "creux_repris_15m:nasdaq",
       "ref_period": [
