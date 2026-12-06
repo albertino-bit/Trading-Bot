@@ -6,9 +6,28 @@
   "risk_pct": 1.0,
   "started_at": "2026-12-04T00:40:33Z",
   "is_default": true,
-  "open": {},
+  "open": {
+    "lab-donchian_1h-1796562000": {
+      "lots": 0.005,
+      "lot_label": "BTC",
+      "risk_amount": 9.76,
+      "risk_pct_effective": 0.976,
+      "notional": 232.24,
+      "leverage": 0.23,
+      "capped_by_leverage": false,
+      "balance_at_open": 1000.0,
+      "risky": false,
+      "warnings": [],
+      "asset": "bitcoin",
+      "direction": "long",
+      "entry": 46447.0,
+      "stop_loss": 44494.556297,
+      "take_profit": 46447.0,
+      "opened_at": "2026-12-06T13:00:00Z"
+    }
+  },
   "history": [],
   "skipped": [],
   "archives": [],
-  "updated_at": "2026-12-04T00:40:33Z"
+  "updated_at": "2026-12-06T18:19:14Z"
 }

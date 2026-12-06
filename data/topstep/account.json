@@ -1,0 +1,13 @@
+{
+  "risk_pct": 0.5,
+  "taken": {},
+  "removed": [],
+  "journal": [],
+  "exits": {},
+  "created_at": "2026-12-06T18:19:24Z",
+  "started_at": null,
+  "archives": [],
+  "mirrored": [
+    "lab-donchian_1h-1796562000"
+  ]
+}
