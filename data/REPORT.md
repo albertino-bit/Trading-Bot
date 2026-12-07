@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 07/12/2026 à 04:09 (Europe/Paris)._
+_Mis à jour le 07/12/2026 à 09:51 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 07/12/2026 à 04:09 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **n/a** — hasard attendu n/a, avantage **n/a**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **+0.00 %** (brut +0.00 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **1** clôturés, 1 ouverts, taux de réussite 100% (hasard attendu 40%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2** clôturés, 3 ouverts, taux de réussite 100% (hasard attendu 43%)
 
 ## Signaux fantômes (apprentissage)
 
@@ -18,18 +18,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 1 | 1 | 0 | 0 | 100% | +9.402 % |
-| rsi | 1 | 1 | 0 | 0 | 100% | +9.402 % |
-| trend_15m | 1 | 1 | 0 | 0 | 100% | +9.402 % |
-| trend_1h | 1 | 1 | 0 | 0 | 100% | +9.402 % |
-| trend_5m | 1 | 1 | 0 | 0 | 100% | +9.402 % |
-| vwap | 1 | 1 | 0 | 0 | 100% | +9.402 % |
+| adx | 2 | 2 | 0 | 0 | 100% | +6.695 % |
+| rsi | 2 | 2 | 0 | 0 | 100% | +6.695 % |
+| trend_15m | 2 | 2 | 0 | 0 | 100% | +6.695 % |
+| trend_1h | 2 | 2 | 0 | 0 | 100% | +6.695 % |
+| trend_5m | 2 | 2 | 0 | 0 | 100% | +6.695 % |
+| vwap | 2 | 2 | 0 | 0 | 100% | +6.695 % |
 
 ### Fantômes par actif
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| bitcoin | 1 | 1 | 0 | 0 | 100% | +9.402 % |
+| bitcoin | 2 | 2 | 0 | 0 | 100% | +6.695 % |
 
 ## Derniers trades
 
@@ -55,6 +55,10 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 Tranches horaires évitées (UTC) : [10, 14]
 
+Corrections par actif :
+
+- euro : {'rsi': 0.958}
+
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
 | indices le matin européen | 0 | n/a | en test |
@@ -63,7 +67,7 @@ Tranches horaires évitées (UTC) : [10, 14]
 | entrées dans l'heure avant l'ouverture américaine | 0 | n/a | en test |
 | reprise juste après un stop | 0 | n/a | en test |
 | nouvel actif : S&P 500 (ES) | 0 | n/a | en test |
-| nouvel actif : Bitcoin (BTC/USD) | 1 | +10.69 R | en test |
+| nouvel actif : Bitcoin (BTC/USD) | 2 | +8.87 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 0 | n/a | en test |
 | horizon ~3 h sur Or (XAU/USD) | 0 | n/a | en test |
 | nouvel actif : Pétrole WTI (CL) | 0 | n/a | en test |
@@ -74,7 +78,8 @@ Notes :
 - macd : -0,16 R ± 0,12 R sur 336 trades éq. → poids ×0,89
 - tranche 10h UTC : -0,37 R sur 55 trades éq. → évitée
 - tranche 14h UTC : -0,31 R sur 84 trades éq. → évitée
-- variante « nouvel actif : Bitcoin (BTC/USD) » en test : 1 trades, +10,69 R net, encore 99 trades avant décision
+- euro, rsi : -0,30 R contre +0,00 R en global sur 50 trades éq. → poids ×0,96 sur cet actif
+- variante « nouvel actif : Bitcoin (BTC/USD) » en test : 2 trades, +8,87 R net, encore 98 trades avant décision
 
 ## Backtests (données historiques 5 min)
 

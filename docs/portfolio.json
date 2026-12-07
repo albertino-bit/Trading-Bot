@@ -24,10 +24,28 @@
       "stop_loss": 44494.556297,
       "take_profit": 46447.0,
       "opened_at": "2026-12-06T13:00:00Z"
+    },
+    "lab-cassure_williams-1796632500": {
+      "lots": 0.004,
+      "lot_label": "BTC",
+      "risk_amount": 8.72,
+      "risk_pct_effective": 0.872,
+      "notional": 194.25,
+      "leverage": 0.19,
+      "capped_by_leverage": false,
+      "balance_at_open": 1000.0,
+      "risky": false,
+      "warnings": [],
+      "asset": "bitcoin",
+      "direction": "long",
+      "entry": 48562.595703125,
+      "stop_loss": 46382.28125,
+      "take_profit": 48562.595703125,
+      "opened_at": "2026-12-07T08:35:00Z"
     }
   },
   "history": [],
   "skipped": [],
   "archives": [],
-  "updated_at": "2026-12-06T18:19:14Z"
+  "updated_at": "2026-12-07T08:51:33Z"
 }

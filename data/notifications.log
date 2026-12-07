@@ -167,3 +167,21 @@ Risque par trade : 1,0 % · positions ouvertes : 1 · trades risqués : 0
 Annonces à fort impact dans les 30 prochaines heures
   🔴 Mon 07/12 14:30 — EUR ECB President-Designate Hernandez de Cos Speaks
 
+--- 2026-12-07T08:51:33.539532+00:00 ---
+↗️ ACHAT · Bitcoin (BTC/USD) · Cassure Williams
+Entrée 48562,60
+SL     46382,28  −4,49 %
+TP     aucun
+Sortie : vente à 01:00 (00:00 UTC), ou au SL (ouverture du jour) (heure de Paris).
+
+Pourquoi : le prix dépasse l'ouverture du jour + la moitié de l'amplitude d'hier (bougie de 09:35)
+Topstep : 1 MBT · risque 218 $ (gardé la nuit : interdit sur un vrai compte Topstep)
+Simulation : 0,004 BTC · risque 8,72 $ (0,9 %)
+MT5 démo : copié tout seul par le pont du PC (5 % du solde au SL)
+Cassure Larry Williams Bitcoin, prouvée sur 2017-2026 (essai 30), mais 2022 et 2025 négatives. Le bot ne passe aucun ordre réel.
+
+--- 2026-12-07T08:51:34.857046+00:00 ---
+🟠 À surveiller : Donchian fermé chaque soir · or (suivi en ombre)
+11 trades réels ; gain cumulé −5,2 R : seuls 3 % des tirages du backtest font pire.
+Cause possible : un avantage qui s'efface, des données différentes du backtest ou un bug, à vérifier à la main. Stratégie en ombre seulement : aucun signal réel n'est concerné.
+
