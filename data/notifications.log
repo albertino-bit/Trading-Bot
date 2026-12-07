@@ -119,3 +119,51 @@ Simulation : 0,005 BTC · risque 9,76 $ (1,0 %)
 MT5 démo : copié tout seul par le pont du PC (5 % du solde au SL)
 Donchian 1 h Bitcoin, prouvé sur 2017-2026 (essai 24). Le bot ne passe aucun ordre réel.
 
+--- 2026-12-07T03:09:03.875256+00:00 ---
+📊 RÉSUMÉ QUOTIDIEN · dimanche 06/12/2026
+Stratégies : 0 trade clôturé · 0 gagnant, 0 perdant · +0,00 R
+Bot classique : 0 TP, 0 SL, 0 expirés · 0,00 %
+14:00 ↗️ Bitcoin achat 46439,80 · Donchian 1 h · ⏳ en cours
+1 R = la perte prévue au SL (≈ 245 $ sur Topstep).
+
+Bot classique
+Signaux proposés : 0
+Réussite du jour : n/a (TP sur TP + SL)
+Réussite cumulée : n/a sur 0 trades clôturés
+Résultat net des coûts (somme des % par trade) : jour 0,00 % · cumulé 0,00 %
+Trades testés en ombre aujourd'hui, sans toucher au compte : 0
+
+Ce que disent les chiffres
+Significatif face au hasard : rien pour l'instant
+
+Apprentissage (recalculé sur tous les trades)
+• macd : -0,16 R ± 0,12 R sur 336 trades éq. → poids ×0,89
+• tranche 10h UTC : -0,37 R sur 55 trades éq. → évitée
+• tranche 14h UTC : -0,31 R sur 84 trades éq. → évitée
+• variante « nouvel actif : Bitcoin (BTC/USD) » en test : 1 trades, +10,69 R net, encore 99 trades avant décision
+• tranches horaires évitées (UTC) : [10, 14]
+
+🧪 Laboratoire en ombre · point de la semaine
+• donchian_1h · Bitcoin : 5 trades clôturés, +2,61 R en moyenne · en cours : achat
+• donchian_1h · Or : 7 trades clôturés, -0,47 R en moyenne · en cours : achat
+• donchian_day · Or : 10 trades clôturés, -0,42 R en moyenne · en cours : achat
+• creux_repris_15m · Nasdaq 100 : 9 trades clôturés, -0,27 R en moyenne
+• noise_area · Nasdaq 100 : 6 trades clôturés, +2,53 R en moyenne
+• noise_area_v2 · Nasdaq 100 : 6 trades clôturés, +0,86 R en moyenne
+• swing_w3 · Bitcoin : 6 trades clôturés, +4,45 R en moyenne
+• nuit_asie · Or : 6 trades clôturés, -0,83 R en moyenne
+• cassure_williams · Bitcoin : 3 trades clôturés, -0,58 R en moyenne
+• double7 · Nasdaq 100 : aucun trade clôturé
+• crabel_nr4 · Or : 1 trade clôturé, +3,88 R en moyenne
+• cassure_williams · Ethereum : 3 trades clôturés, -0,86 R en moyenne
+Suivi silencieux : aucune notification de trade, uniquement ce point du dimanche.
+
+💼 SIMULATION DE COMPTE (balance par défaut, non définie)
+Balance : 1 000,00 $ (départ 1 000,00 $ le 04/12/2026)
+Résultat : 0,00 $, soit 0,00 % · plus haut 1 000,00 $ · repli depuis le plus haut 0,0 %
+Trades : 0 (0 gagnants, 0 perdants) · gain moyen 0,00 $ · perte moyenne 0,00 $
+Risque par trade : 1,0 % · positions ouvertes : 1 · trades risqués : 0
+
+Annonces à fort impact dans les 30 prochaines heures
+  🔴 Mon 07/12 14:30 — EUR ECB President-Designate Hernandez de Cos Speaks
+
