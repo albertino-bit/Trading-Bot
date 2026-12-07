@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 07/12/2026 à 01:27 (Europe/Paris)._
+_Mis à jour le 07/12/2026 à 02:50 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -46,19 +46,14 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | adx | 1.0 |
 | vwap | 0.75 |
 | rsi | 1.0 |
-| macd | 1.0 |
+| macd | 0.89 |
 | level | 1.0 |
 | volume | 0.75 |
 | orb | 1.0 |
 | pdhl | 1.0 |
 | corr | 0.5 |
 
-Tranches horaires évitées (UTC) : [10]
-
-Corrections par actif :
-
-- bitcoin : {'macd': 0.844}
-- euro : {'rsi': 0.934}
+Tranches horaires évitées (UTC) : [10, 14]
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
@@ -76,22 +71,22 @@ Corrections par actif :
 
 Notes :
 
-- tranche 10h UTC : -0,41 R sur 49 trades éq. → évitée
-- bitcoin, macd : -0,43 R contre -0,04 R en global sur 34 trades éq. → poids ×0,84 sur cet actif
-- euro, rsi : -0,34 R contre -0,03 R en global sur 53 trades éq. → poids ×0,93 sur cet actif
+- macd : -0,16 R ± 0,12 R sur 336 trades éq. → poids ×0,89
+- tranche 10h UTC : -0,37 R sur 55 trades éq. → évitée
+- tranche 14h UTC : -0,31 R sur 84 trades éq. → évitée
 - variante « nouvel actif : Bitcoin (BTC/USD) » en test : 1 trades, +10,69 R net, encore 99 trades avant décision
 
 ## Backtests (données historiques 5 min)
 
 | Actif | Période | Signaux | TP | SL | Expirés | Taux de réussite | Hasard attendu | Avantage | P&L net | Espérance nette / trade |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Nasdaq 100 (NQ) | 09/07/2026 → 30/11/2026 | 84 | 19 | 59 | 6 | 24% | 25% | -1% | +1.54 % | +0.018 % |
-| S&P 500 (ES) | 09/07/2026 → 30/11/2026 | 161 | 58 | 81 | 22 | 42% | 41% | +0% | +1.28 % | +0.008 % |
-| Bitcoin (BTC/USD) | 20/07/2026 → 30/11/2026 | 121 | 36 | 65 | 20 | 36% | 41% | -5% | -8.22 % | -0.068 % |
-| Ethereum (ETH/USD) | 20/07/2026 → 30/11/2026 | 121 | 31 | 65 | 25 | 32% | 41% | -8% | -14.50 % | -0.120 % |
-| Or (XAU/USD) | 09/07/2026 → 30/11/2026 | 196 | 61 | 88 | 47 | 41% | 42% | -1% | -2.80 % | -0.014 % |
-| Pétrole WTI (CL) | 14/07/2026 → 30/11/2026 | 244 | 63 | 132 | 49 | 32% | 41% | -9% | -15.93 % | -0.065 % |
-| Euro / dollar (6E) | 14/07/2026 → 30/11/2026 | 71 | 18 | 44 | 9 | 29% | 40% | -11% | -1.60 % | -0.022 % |
+| Nasdaq 100 (NQ) | 09/07/2026 → 07/12/2026 | 89 | 19 | 65 | 5 | 23% | 25% | -2% | -2.82 % | -0.032 % |
+| S&P 500 (ES) | 09/07/2026 → 07/12/2026 | 163 | 58 | 86 | 19 | 40% | 42% | -1% | +0.36 % | +0.002 % |
+| Bitcoin (BTC/USD) | 20/07/2026 → 07/12/2026 | 129 | 38 | 67 | 24 | 36% | 41% | -5% | -7.32 % | -0.057 % |
+| Ethereum (ETH/USD) | 20/07/2026 → 07/12/2026 | 128 | 39 | 67 | 22 | 37% | 41% | -4% | -10.60 % | -0.083 % |
+| Or (XAU/USD) | 09/07/2026 → 07/12/2026 | 182 | 56 | 80 | 46 | 41% | 42% | -1% | -2.73 % | -0.015 % |
+| Pétrole WTI (CL) | 14/07/2026 → 07/12/2026 | 259 | 70 | 139 | 50 | 33% | 41% | -8% | -15.94 % | -0.061 % |
+| Euro / dollar (6E) | 14/07/2026 → 07/12/2026 | 64 | 16 | 38 | 10 | 30% | 40% | -10% | -1.46 % | -0.023 % |
 
 ---
 
