@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "id": "974554374d",
+    "asset": "bitcoin",
+    "asset_label": "Bitcoin (BTC/USD)",
+    "direction": "long",
+    "entry": 46572.0,
+    "take_profit": 46888.0,
+    "stop_loss": 46309.0,
+    "risk_reward": 1.2,
+    "confidence": "fort",
+    "score": 5.75,
+    "criteria": [
+      "adx",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 768.3 (1.65 %), TP = 41 % du range, SL = 34 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+    "news_context": "actualité calme sur les 2 dernières heures",
+    "created_at": "2026-12-07T00:27:24Z",
+    "expires_at": "2026-12-07T01:27:24Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 768.257826,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 1.0,
+      "details": {
+        "trend_5m": "EMA20 46363.90 / EMA50 46334.72 (5 min)",
+        "trend_15m": "EMA20 46356.31 / EMA50 46063.52",
+        "trend_1h": "prix vs EMA20 1 h 45747.99",
+        "adx": "ADX15 19.1 (+DI 22.9 / -DI 18.1)",
+        "vwap": "VWAP jour 46502.16",
+        "rsi": "RSI14 5 min 58.6",
+        "macd": "histogramme MACD 45.0317",
+        "level": "support 45910.2 / résistance 46923.1",
+        "volume": "z-score volume -0.72",
+        "pdhl": "veille : haut 47267.5 / bas 42883.6",
+        "activity": "activité de l'heure 0.90× la moyenne"
+      },
+      "support": 45910.23,
+      "resistance": 46923.07,
+      "atr_5m": 181.18627446002344,
+      "atr_ratio": 0.8769813157011336,
+      "hourly_range_pct": 1.6496,
+      "adx_15m": 19.13451996462013,
+      "sigma_5m": 0.002693179780190361,
+      "p_resolution": 0.7916666666666666,
+      "p_tp_neutral": 0.3606666666666667,
+      "activity_ratio": 0.902,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 19.13,
+        "rsi_dir": 58.57,
+        "vwap_ext": 0.091,
+        "ema_ext": 0.271,
+        "atr_ratio": 0.877,
+        "activity": 0.902,
+        "range_pct": 1.6496,
+        "cost_r": 0.1062,
+        "us_open_min": -842.6,
+        "weekday": 0
+      },
+      "price_time": "2026-12-07T00:25:00Z",
+      "variant": "essai_bitcoin"
+    }
+  }
+]
