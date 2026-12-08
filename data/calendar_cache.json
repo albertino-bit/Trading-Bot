@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T07:50:56.009539+00:00",
+ "fetched_at": "2026-12-08T19:57:18.240933+00:00",
  "events": [
   {
    "name": "AUD ANZ Job Advertisements m/m (précédent 2.2%)",
@@ -209,7 +209,7 @@
   },
   {
    "name": "GBP 10-y Bond Auction (précédent 5.27|3.4)",
-   "at": "2026-12-08T10:33:00+00:00",
+   "at": "2026-12-08T10:02:00+00:00",
    "impact": "low",
    "assets": []
   },
@@ -220,14 +220,14 @@
    "assets": []
   },
   {
-   "name": "USD ADP Weekly Employment Change",
-   "at": "2026-12-08T13:15:00+00:00",
+   "name": "USD ADP Weekly Employment Change (précédent 21.0K)",
+   "at": "2026-12-08T13:14:00+00:00",
    "impact": "low",
    "assets": []
   },
   {
-   "name": "USD ADP Weekly Employment Change (précédent 21.0K)",
-   "at": "2026-12-08T13:16:00+00:00",
+   "name": "USD ADP Weekly Employment Change (précédent 16.5K)",
+   "at": "2026-12-08T13:15:00+00:00",
    "impact": "low",
    "assets": []
   },
@@ -253,6 +253,12 @@
    "name": "USD Trade Balance (prévu -119.3B, précédent -105.0B)",
    "at": "2026-12-08T13:30:00+00:00",
    "impact": "low",
+   "assets": []
+  },
+  {
+   "name": "USD Treasury Sec Bessent Speaks",
+   "at": "2026-12-08T14:30:00+00:00",
+   "impact": "medium",
    "assets": []
   },
   {
@@ -364,7 +370,7 @@
    "assets": []
   },
   {
-   "name": "USD Crude Oil Inventories (précédent 3.3M)",
+   "name": "USD Crude Oil Inventories (prévu 1.5M, précédent 3.3M)",
    "at": "2026-12-09T15:30:00+00:00",
    "impact": "high",
    "assets": [

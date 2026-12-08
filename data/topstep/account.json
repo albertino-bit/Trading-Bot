@@ -2,27 +2,38 @@
   "risk_pct": 0.5,
   "taken": {},
   "removed": [],
-  "journal": [],
+  "journal": [
+    {
+      "id": "j12081600bit",
+      "asset": "bitcoin",
+      "direction": "short",
+      "entry": 46335.23828125,
+      "exit": 47487.10082530564,
+      "contracts": 2,
+      "opened_at": "2026-12-08T16:00:00Z",
+      "closed_at": "2026-12-08T19:00:00Z",
+      "note": "signal réel donchian_1h:bitcoin"
+    },
+    {
+      "id": "j12070835bit",
+      "asset": "bitcoin",
+      "direction": "long",
+      "entry": 48562.595703125,
+      "exit": 48334.328125,
+      "contracts": 1,
+      "opened_at": "2026-12-07T08:35:00Z",
+      "closed_at": "2026-12-08T08:35:00Z",
+      "note": "signal réel cassure_williams:bitcoin"
+    }
+  ],
   "exits": {},
   "created_at": "2026-12-06T18:19:24Z",
   "started_at": null,
   "archives": [],
   "mirrored": [
     "lab-cassure_williams-1796632500",
-    "lab-donchian_1h-1796562000"
+    "lab-donchian_1h-1796562000",
+    "lab-donchian_1h-1796745600"
   ],
-  "open_lab": [
-    {
-      "id": "j12070835bit",
-      "asset": "bitcoin",
-      "direction": "long",
-      "entry": 48562.595703125,
-      "stop": 46382.28125,
-      "target": null,
-      "contracts": 1,
-      "opened_at": "2026-12-07T08:35:00Z",
-      "expires_at": "2026-12-08T08:35:00Z",
-      "note": "signal réel cassure_williams:bitcoin"
-    }
-  ]
+  "open_lab": []
 }
