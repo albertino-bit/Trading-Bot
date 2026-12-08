@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:24:05Z",
+  "updated_at": "2026-12-08T07:50:51Z",
   "cells": {
     "donchian_1h:bitcoin": {
       "n": 6,
@@ -68,19 +68,19 @@
       "since_status": "2026-12-07T08:51:26Z"
     },
     "creux_repris_15m:nasdaq": {
-      "n": 9,
-      "cum_r": -2.3957,
-      "dd_r": 5.0745,
+      "n": 12,
+      "cum_r": -1.9171,
+      "dd_r": 6.0904,
       "ref_n": 661,
       "ref_mean_r": 0.0933,
-      "cum_pct": 0.2662,
-      "dd_pct": 0.7324,
+      "cum_pct": 0.304,
+      "dd_pct": 0.7454,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -6.756,
-        "cum_p50": 0.585,
-        "cum_p95": 9.22,
-        "dd_p95": 7.54
+        "cum_p5": -7.588,
+        "cum_p50": 0.892,
+        "cum_p95": 10.892,
+        "dd_p95": 9.147
       },
       "label": "creux_repris_15m:nasdaq",
       "ref_period": [
