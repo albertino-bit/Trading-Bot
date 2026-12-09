@@ -261,3 +261,45 @@ Topstep : −26,15 $ (1 MBT, frais compris)
 Simulation : −1,03 $ · balance 990,11 $
 MT5 démo : résultat dans l'onglet Démo MT5 (le pont ferme la copie tout seul)
 
+--- 2026-12-09T06:33:25.226290+00:00 ---
+📊 RÉSUMÉ QUOTIDIEN · mardi 08/12/2026
+Stratégies : 2 trades clôturés · 0 gagnant, 2 perdants · −1,13 R
+Bot classique : 0 TP, 0 SL, 0 expirés · 0,00 %
+07/12 09:35 ↗️ Bitcoin achat 48562,60 · Cassure Williams · ❌ −0,10 R (−0,47 %)
+17:00 ↘️ Bitcoin vente 46335,24 · Donchian 1 h · ❌ −1,03 R (−2,49 %)
+1 R = la perte prévue au SL (≈ 245 $ sur Topstep).
+
+Bot classique
+Signaux proposés : 0
+Réussite du jour : n/a (TP sur TP + SL)
+Réussite cumulée : n/a sur 0 trades clôturés
+Résultat net des coûts (somme des % par trade) : jour 0,00 % · cumulé 0,00 %
+Trades testés en ombre aujourd'hui, sans toucher au compte : 1
+
+Ce que disent les chiffres
+Significatif face au hasard : rien pour l'instant
+
+Apprentissage (recalculé sur tous les trades)
+• macd : -0,17 R ± 0,12 R sur 335 trades éq. → poids ×0,88
+• tranche 10h UTC : -0,37 R sur 55 trades éq. → évitée
+• tranche 14h UTC : -0,31 R sur 84 trades éq. → évitée
+• variante « nouvel actif : Bitcoin (BTC/USD) » en test : 2 trades, +8,87 R net, encore 98 trades avant décision
+• variante « nouvel actif : Ethereum (ETH/USD) » en test : 1 trades, -5,69 R net, encore 99 trades avant décision
+• variante « horizon ~3 h sur Or (XAU/USD) » en test : 1 trades, -1,04 R net, encore 99 trades avant décision
+• variante « nouvel actif : Pétrole WTI (CL) » en test : 1 trades, +1,38 R net, encore 99 trades avant décision
+• tranches horaires évitées (UTC) : [10, 14]
+
+💼 SIMULATION DE COMPTE (balance par défaut, non définie)
+Balance : 990,11 $ (départ 1 000,00 $ le 04/12/2026)
+Résultat : −9,89 $, soit −0,99 % · plus haut 1 000,58 $ · repli depuis le plus haut 1,1 %
+Trades : 3 (1 gagnants, 2 perdants) · gain moyen +0,58 $ · perte moyenne −5,23 $
+Risque par trade : 1,0 % · positions ouvertes : 0 · trades risqués : 0
+
+Annonces à fort impact dans les 30 prochaines heures
+  🔴 Wed 09/12 16:30 — USD Crude Oil Inventories (prévu 1.5M, précédent 3.3M)
+  🔴 Wed 09/12 20:00 — FOMC décision de taux (+ projections)
+  🔴 Wed 09/12 20:00 — USD Federal Funds Rate (prévu 4.25%, précédent 4.00%)
+  🔴 Wed 09/12 20:00 — USD FOMC Economic Projections
+  🔴 Wed 09/12 20:00 — USD FOMC Statement
+  🔴 Wed 09/12 20:30 — USD FOMC Press Conference
+
