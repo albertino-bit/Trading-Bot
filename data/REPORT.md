@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 08/12/2026 à 20:57 (Europe/Paris)._
+_Mis à jour le 09/12/2026 à 05:42 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 08/12/2026 à 20:57 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **n/a** — hasard attendu n/a, avantage **n/a**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **+0.00 %** (brut +0.00 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **5** clôturés, 1 ouverts, taux de réussite 40% (hasard attendu 41%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **6** clôturés, 0 ouverts, taux de réussite 50% (hasard attendu 41%)
 
 ## Signaux fantômes (apprentissage)
 
@@ -18,14 +18,15 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 5 | 2 | 3 | 0 | 40% | +1.871 % |
+| adx | 6 | 3 | 3 | 0 | 50% | +1.615 % |
 | corr | 3 | 0 | 3 | 0 | 0% | -1.344 % |
+| level | 1 | 1 | 0 | 0 | 100% | +0.336 % |
 | macd | 1 | 0 | 1 | 0 | 0% | -0.500 % |
-| rsi | 5 | 2 | 3 | 0 | 40% | +1.871 % |
-| trend_15m | 5 | 2 | 3 | 0 | 40% | +1.871 % |
-| trend_1h | 5 | 2 | 3 | 0 | 40% | +1.871 % |
-| trend_5m | 5 | 2 | 3 | 0 | 40% | +1.871 % |
-| vwap | 5 | 2 | 3 | 0 | 40% | +1.871 % |
+| rsi | 6 | 3 | 3 | 0 | 50% | +1.615 % |
+| trend_15m | 6 | 3 | 3 | 0 | 50% | +1.615 % |
+| trend_1h | 6 | 3 | 3 | 0 | 50% | +1.615 % |
+| trend_5m | 6 | 3 | 3 | 0 | 50% | +1.615 % |
+| vwap | 6 | 3 | 3 | 0 | 50% | +1.615 % |
 
 ### Fantômes par actif
 
@@ -34,6 +35,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 2 | 2 | 0 | 0 | 100% | +6.695 % |
 | ethereum | 1 | 0 | 1 | 0 | 0% | -3.264 % |
 | gold | 2 | 0 | 2 | 0 | 0% | -0.384 % |
+| oil | 1 | 1 | 0 | 0 | 100% | +0.336 % |
 
 ## Derniers trades
 
@@ -70,7 +72,7 @@ Tranches horaires évitées (UTC) : [10, 14]
 | nouvel actif : Bitcoin (BTC/USD) | 2 | +8.87 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 1 | -5.69 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 1 | -1.04 R | en test |
-| nouvel actif : Pétrole WTI (CL) | 0 | n/a | en test |
+| nouvel actif : Pétrole WTI (CL) | 1 | +1.38 R | en test |
 | nouvel actif : Euro / dollar (6E) | 0 | n/a | en test |
 
 Notes :
@@ -81,6 +83,7 @@ Notes :
 - variante « nouvel actif : Bitcoin (BTC/USD) » en test : 2 trades, +8,87 R net, encore 98 trades avant décision
 - variante « nouvel actif : Ethereum (ETH/USD) » en test : 1 trades, -5,69 R net, encore 99 trades avant décision
 - variante « horizon ~3 h sur Or (XAU/USD) » en test : 1 trades, -1,04 R net, encore 99 trades avant décision
+- variante « nouvel actif : Pétrole WTI (CL) » en test : 1 trades, +1,38 R net, encore 99 trades avant décision
 
 ## Backtests (données historiques 5 min)
 

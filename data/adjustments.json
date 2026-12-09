@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:28:58.658907+00:00",
+  "updated_at": "2026-12-09T04:42:01.223271+00:00",
   "method": "v2 : recalcul complet, marge de sécurité, résultats en R, sources pondérées",
   "weights": {
     "trend_5m": 1.0,
@@ -127,19 +127,19 @@
         "trend_1h",
         "adx"
       ],
-      "n": 1019,
-      "n_eff": 1009.5,
-      "mean_r": -0.0263,
-      "margin_r": 0.0824,
+      "n": 1020,
+      "n_eff": 1008.6,
+      "mean_r": -0.0228,
+      "margin_r": 0.0825,
       "multiplier": 1.0
     },
     "vwap": {
       "members": [
         "vwap"
       ],
-      "n": 765,
-      "n_eff": 755.6,
-      "mean_r": -0.0146,
+      "n": 766,
+      "n_eff": 754.8,
+      "mean_r": -0.0099,
       "margin_r": 0.1001,
       "multiplier": 1.0
     },
@@ -147,10 +147,10 @@
       "members": [
         "rsi"
       ],
-      "n": 841,
-      "n_eff": 831.5,
-      "mean_r": -0.017,
-      "margin_r": 0.0932,
+      "n": 842,
+      "n_eff": 830.7,
+      "mean_r": -0.0127,
+      "margin_r": 0.0933,
       "multiplier": 1.0
     },
     "macd": {
@@ -167,10 +167,10 @@
       "members": [
         "level"
       ],
-      "n": 113,
-      "n_eff": 113.0,
-      "mean_r": -0.1889,
-      "margin_r": 0.1903,
+      "n": 114,
+      "n_eff": 112.1,
+      "mean_r": -0.1538,
+      "margin_r": 0.1942,
       "multiplier": 1.0
     },
     "volume": {
@@ -216,9 +216,9 @@
   },
   "overview": {
     "fantômes": {
-      "n": 5,
-      "mean_r": 2.074,
-      "margin_r": 5.8532
+      "n": 6,
+      "mean_r": 1.9784,
+      "margin_r": 4.7828
     },
     "backtest": {
       "n": 1014,
@@ -301,11 +301,11 @@
     },
     "essai_oil": {
       "label": "nouvel actif : Pétrole WTI (CL)",
-      "n": 0,
-      "mean_net_r": null,
+      "n": 1,
+      "mean_net_r": 1.377,
       "lower_r": null,
       "promoted": false,
-      "missing": 100
+      "missing": 99
     },
     "essai_euro": {
       "label": "nouvel actif : Euro / dollar (6E)",
@@ -323,7 +323,7 @@
   "variants_z": 2.75,
   "promoted_variants": [],
   "context": {
-    "n": 1019,
+    "n": 1020,
     "features": {
       "adx": {
         "label": "force de tendance (ADX 15 min)",
@@ -332,10 +332,10 @@
             "label": "bas (< 26)",
             "lo": -1000000000.0,
             "hi": 26.11,
-            "n": 339,
-            "n_eff": 333.4,
-            "mean_r": -0.0574,
-            "margin_r": 0.1721,
+            "n": 340,
+            "n_eff": 332.7,
+            "mean_r": -0.0466,
+            "margin_r": 0.1726,
             "avoid": false
           },
           {
@@ -367,9 +367,9 @@
             "label": "bas (< 60)",
             "lo": -1000000000.0,
             "hi": 59.91,
-            "n": 339,
-            "n_eff": 333.4,
-            "mean_r": 0.0728,
+            "n": 340,
+            "n_eff": 332.7,
+            "mean_r": 0.0828,
             "margin_r": 0.2241,
             "avoid": false
           },
@@ -401,21 +401,21 @@
           {
             "label": "bas (< 0,92)",
             "lo": -1000000000.0,
-            "hi": 0.9162,
+            "hi": 0.915,
             "n": 262,
-            "n_eff": 256.5,
-            "mean_r": 0.0345,
-            "margin_r": 0.2024,
+            "n_eff": 254.8,
+            "mean_r": 0.0455,
+            "margin_r": 0.2036,
             "avoid": false
           },
           {
             "label": "milieu (0,92 à 1,49)",
-            "lo": 0.9162,
+            "lo": 0.915,
             "hi": 1.4865,
-            "n": 262,
-            "n_eff": 260.1,
-            "mean_r": -0.1354,
-            "margin_r": 0.2015,
+            "n": 263,
+            "n_eff": 261.1,
+            "mean_r": -0.1326,
+            "margin_r": 0.2008,
             "avoid": false
           },
           {
@@ -437,10 +437,10 @@
             "label": "bas (< 0,27)",
             "lo": -1000000000.0,
             "hi": 0.2688,
-            "n": 339,
-            "n_eff": 335.2,
-            "mean_r": 0.004,
-            "margin_r": 0.2048,
+            "n": 340,
+            "n_eff": 334.4,
+            "mean_r": 0.0144,
+            "margin_r": 0.205,
             "avoid": false
           },
           {
@@ -472,10 +472,10 @@
             "label": "bas (< 1,12)",
             "lo": -1000000000.0,
             "hi": 1.12,
-            "n": 338,
-            "n_eff": 330.7,
-            "mean_r": -0.0675,
-            "margin_r": 0.177,
+            "n": 339,
+            "n_eff": 330.0,
+            "mean_r": -0.0566,
+            "margin_r": 0.1775,
             "avoid": false
           },
           {
@@ -517,10 +517,10 @@
             "label": "milieu (1,04 à 1,35)",
             "lo": 1.036,
             "hi": 1.353,
-            "n": 339,
-            "n_eff": 337.1,
-            "mean_r": 0.0009,
-            "margin_r": 0.2011,
+            "n": 340,
+            "n_eff": 336.2,
+            "mean_r": 0.0114,
+            "margin_r": 0.2014,
             "avoid": false
           },
           {
@@ -541,21 +541,21 @@
           {
             "label": "bas (< 0,45)",
             "lo": -1000000000.0,
-            "hi": 0.4465,
-            "n": 339,
-            "n_eff": 339.0,
-            "mean_r": -0.0733,
-            "margin_r": 0.1584,
+            "hi": 0.447,
+            "n": 340,
+            "n_eff": 340.0,
+            "mean_r": -0.0716,
+            "margin_r": 0.158,
             "avoid": false
           },
           {
             "label": "milieu (0,45 à 0,90)",
-            "lo": 0.4465,
+            "lo": 0.447,
             "hi": 0.903,
             "n": 340,
-            "n_eff": 338.1,
-            "mean_r": -0.0585,
-            "margin_r": 0.1606,
+            "n_eff": 336.2,
+            "mean_r": -0.0492,
+            "margin_r": 0.1616,
             "avoid": false
           },
           {
@@ -576,21 +576,21 @@
           {
             "label": "bas (< 0,09)",
             "lo": -1000000000.0,
-            "hi": 0.085,
-            "n": 339,
-            "n_eff": 333.4,
-            "mean_r": 0.0372,
-            "margin_r": 0.2086,
+            "hi": 0.0853,
+            "n": 340,
+            "n_eff": 334.4,
+            "mean_r": 0.0342,
+            "margin_r": 0.2081,
             "avoid": false
           },
           {
             "label": "milieu (0,09 à 0,14)",
-            "lo": 0.085,
+            "lo": 0.0853,
             "hi": 0.1409,
             "n": 340,
-            "n_eff": 336.2,
-            "mean_r": -0.0125,
-            "margin_r": 0.1831,
+            "n_eff": 334.4,
+            "mean_r": 0.0009,
+            "margin_r": 0.1839,
             "avoid": false
           },
           {
@@ -632,10 +632,10 @@
             "label": "plus de 1 h 30 après l'ouverture US",
             "lo": 90.0,
             "hi": 1000000000.0,
-            "n": 423,
-            "n_eff": 421.1,
-            "mean_r": 0.0731,
-            "margin_r": 0.1775,
+            "n": 424,
+            "n_eff": 420.2,
+            "mean_r": 0.0811,
+            "margin_r": 0.1777,
             "avoid": false
           }
         ]
@@ -657,10 +657,10 @@
             "label": "mardi",
             "lo": 1,
             "hi": 2,
-            "n": 181,
-            "n_eff": 181.0,
-            "mean_r": -0.0012,
-            "margin_r": 0.214,
+            "n": 182,
+            "n_eff": 180.1,
+            "mean_r": 0.0184,
+            "margin_r": 0.2155,
             "avoid": false
           },
           {
@@ -720,9 +720,9 @@
   },
   "exits": {
     "réels et en ombre": {
-      "n": 5,
-      "current_net_r": 1.9868,
-      "mfe_median": 0.789,
+      "n": 6,
+      "current_net_r": 1.8852,
+      "mfe_median": 2.25,
       "sl_reached": {
         "0.5": 1,
         "0.8": 0,
@@ -731,21 +731,21 @@
       "n_sl": 3,
       "rules": {
         "0.5": {
-          "net_r": 0.0359,
-          "diff_r": -1.9509,
-          "margin_r": 4.3304,
+          "net_r": 0.0094,
+          "diff_r": -1.8758,
+          "margin_r": 3.5388,
           "better": false
         },
         "0.8": {
-          "net_r": 1.9868,
-          "diff_r": 0.0,
-          "margin_r": 0.0,
+          "net_r": 1.6352,
+          "diff_r": -0.25,
+          "margin_r": 0.49,
           "better": false
         },
         "1.0": {
-          "net_r": 1.9868,
-          "diff_r": 0.0,
-          "margin_r": 0.0,
+          "net_r": 1.6352,
+          "diff_r": -0.25,
+          "margin_r": 0.49,
           "better": false
         }
       }
@@ -858,11 +858,12 @@
     "tranche 14h UTC : -0,31 R sur 84 trades éq. → évitée",
     "variante « nouvel actif : Bitcoin (BTC/USD) » en test : 2 trades, +8,87 R net, encore 98 trades avant décision",
     "variante « nouvel actif : Ethereum (ETH/USD) » en test : 1 trades, -5,69 R net, encore 99 trades avant décision",
-    "variante « horizon ~3 h sur Or (XAU/USD) » en test : 1 trades, -1,04 R net, encore 99 trades avant décision"
+    "variante « horizon ~3 h sur Or (XAU/USD) » en test : 1 trades, -1,04 R net, encore 99 trades avant décision",
+    "variante « nouvel actif : Pétrole WTI (CL) » en test : 1 trades, +1,38 R net, encore 99 trades avant décision"
   ],
-  "sample": 1019,
+  "sample": 1020,
   "sample_by_source": {
-    "shadow": 5,
+    "shadow": 6,
     "backtest": 1014
   }
 }

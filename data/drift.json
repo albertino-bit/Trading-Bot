@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:57:13Z",
+  "updated_at": "2026-12-09T04:42:00Z",
   "cells": {
     "donchian_1h:bitcoin": {
       "n": 7,
@@ -24,19 +24,19 @@
       "since_status": "2026-12-06T18:19:11Z"
     },
     "donchian_1h:gold": {
-      "n": 7,
-      "cum_r": -3.2838,
-      "dd_r": 3.2838,
+      "n": 8,
+      "cum_r": -3.9846,
+      "dd_r": 3.9846,
       "ref_n": 313,
       "ref_mean_r": 0.1519,
-      "cum_pct": 0.1562,
-      "dd_pct": 0.6528,
+      "cum_pct": 0.1332,
+      "dd_pct": 0.707,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -4.904,
-        "cum_p50": 0.353,
-        "cum_p95": 10.807,
-        "dd_p95": 5.513
+        "cum_p5": -5.291,
+        "cum_p50": 0.336,
+        "cum_p95": 11.069,
+        "dd_p95": 6.03
       },
       "label": "Donchian 1 h · or",
       "ref_period": [
