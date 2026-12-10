@@ -303,3 +303,13 @@ Annonces à fort impact dans les 30 prochaines heures
   🔴 Wed 09/12 20:00 — USD FOMC Statement
   🔴 Wed 09/12 20:30 — USD FOMC Press Conference
 
+--- 2026-12-10T07:54:59.313550+00:00 ---
+🟠 À surveiller : Donchian 1 h · or (suivi en ombre)
+11 trades réels ; gain cumulé −7,0 R : seuls 3 % des tirages du backtest font pire.
+Cause possible : un avantage qui s'efface, des données différentes du backtest ou un bug, à vérifier à la main. Stratégie en ombre seulement : aucun signal réel n'est concerné.
+
+--- 2026-12-10T07:54:59.349360+00:00 ---
+🔴 Décrochage : Donchian fermé chaque soir · or (suivi en ombre)
+13 trades réels ; gain cumulé −7,2 R : seuls 1 % des tirages du backtest font pire ; pire baisse −7,2 R : plus profonde que 99 % des tirages.
+Cause possible : un avantage qui s'efface, des données différentes du backtest ou un bug, à vérifier à la main. Stratégie en ombre seulement : aucun signal réel n'est concerné.
+

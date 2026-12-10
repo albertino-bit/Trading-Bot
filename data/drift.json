@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-09T18:31:43Z",
+  "updated_at": "2026-12-10T07:54:54Z",
   "cells": {
     "donchian_1h:bitcoin": {
-      "n": 7,
-      "cum_r": 12.0972,
+      "n": 8,
+      "cum_r": 12.7738,
       "dd_r": 3.4485,
       "ref_n": 511,
       "ref_mean_r": 0.0728,
-      "cum_pct": 0.9562,
-      "dd_pct": 0.6196,
+      "cum_pct": 0.9556,
+      "dd_pct": 0.5416,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -5.448,
-        "cum_p50": -0.782,
-        "cum_p95": 10.724,
-        "dd_p95": 5.646
+        "cum_p5": -5.911,
+        "cum_p50": -0.705,
+        "cum_p95": 11.71,
+        "dd_p95": 6.196
       },
       "label": "Donchian 1 h · Bitcoin",
       "ref_period": [
@@ -24,63 +24,63 @@
       "since_status": "2026-12-06T18:19:11Z"
     },
     "donchian_1h:gold": {
-      "n": 9,
-      "cum_r": -4.9931,
-      "dd_r": 4.9931,
+      "n": 11,
+      "cum_r": -7.0072,
+      "dd_r": 7.0072,
       "ref_n": 313,
       "ref_mean_r": 0.1519,
-      "cum_pct": 0.0852,
-      "dd_pct": 0.8198,
-      "status": "dans la norme",
+      "cum_pct": 0.0296,
+      "dd_pct": 0.9354,
+      "status": "à surveiller",
       "band": {
-        "cum_p5": -5.784,
-        "cum_p50": 0.452,
-        "cum_p95": 11.548,
-        "dd_p95": 6.523
+        "cum_p5": -6.277,
+        "cum_p50": 0.766,
+        "cum_p95": 12.661,
+        "dd_p95": 7.326
       },
       "label": "Donchian 1 h · or",
       "ref_period": [
         "2024-09-22",
         "2026-10-02"
       ],
-      "since_status": "2026-12-04T00:42:44Z"
+      "since_status": "2026-12-10T07:54:54Z"
     },
     "donchian_day:gold": {
-      "n": 12,
-      "cum_r": -6.1994,
-      "dd_r": 6.1994,
+      "n": 13,
+      "cum_r": -7.2083,
+      "dd_r": 7.2083,
       "ref_n": 482,
       "ref_mean_r": 0.0882,
-      "cum_pct": 0.0146,
-      "dd_pct": 0.9642,
-      "status": "à surveiller",
+      "cum_pct": 0.0082,
+      "dd_pct": 0.9856,
+      "status": "décroché",
       "band": {
-        "cum_p5": -4.709,
-        "cum_p50": 0.896,
-        "cum_p95": 7.81,
-        "dd_p95": 5.912
+        "cum_p5": -4.968,
+        "cum_p50": 0.972,
+        "cum_p95": 8.183,
+        "dd_p95": 6.087
       },
       "label": "Donchian fermé chaque soir · or",
       "ref_period": [
         "2024-09-22",
         "2026-10-02"
       ],
-      "since_status": "2026-12-07T08:51:26Z"
+      "since_status": "2026-12-10T07:54:54Z"
     },
     "creux_repris_15m:nasdaq": {
-      "n": 13,
-      "cum_r": -1.3211,
+      "n": 15,
+      "cum_r": -1.5176,
       "dd_r": 6.0904,
       "ref_n": 661,
       "ref_mean_r": 0.0933,
-      "cum_pct": 0.3438,
-      "dd_pct": 0.705,
+      "cum_pct": 0.3398,
+      "dd_pct": 0.6508,
       "status": "dans la norme",
       "band": {
-        "cum_p5": -8.274,
-        "cum_p50": 1.07,
-        "cum_p95": 11.066,
-        "dd_p95": 9.496
+        "cum_p5": -8.907,
+        "cum_p50": 1.145,
+        "cum_p95": 12.048,
+        "dd_p95": 10.391
       },
       "label": "creux_repris_15m:nasdaq",
       "ref_period": [
