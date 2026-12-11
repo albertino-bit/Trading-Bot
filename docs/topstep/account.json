@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:16:06Z",
+  "updated_at": "2026-12-11T01:16:28Z",
   "rules": {
     "account": "50K",
     "start_balance": 50000.0,
@@ -35,7 +35,7 @@
   "needed_profit": 3000.0,
   "best_day": -263.16,
   "consistency_ok": true,
-  "today": "2026-12-10",
+  "today": "2026-12-11",
   "today_pnl": 0.0,
   "room_today": 1000.0,
   "status": "en cours",

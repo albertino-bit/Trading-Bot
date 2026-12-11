@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:54:54Z",
+  "updated_at": "2026-12-11T01:16:21Z",
   "cells": {
     "donchian_1h:bitcoin": {
       "n": 8,
@@ -46,26 +46,26 @@
       "since_status": "2026-12-10T07:54:54Z"
     },
     "donchian_day:gold": {
-      "n": 13,
-      "cum_r": -7.2083,
+      "n": 14,
+      "cum_r": -6.6953,
       "dd_r": 7.2083,
       "ref_n": 482,
       "ref_mean_r": 0.0882,
-      "cum_pct": 0.0082,
-      "dd_pct": 0.9856,
-      "status": "décroché",
+      "cum_pct": 0.0168,
+      "dd_pct": 0.9752,
+      "status": "à surveiller",
       "band": {
-        "cum_p5": -4.968,
-        "cum_p50": 0.972,
-        "cum_p95": 8.183,
-        "dd_p95": 6.087
+        "cum_p5": -5.218,
+        "cum_p50": 1.066,
+        "cum_p95": 8.312,
+        "dd_p95": 6.468
       },
       "label": "Donchian fermé chaque soir · or",
       "ref_period": [
         "2024-09-22",
         "2026-10-02"
       ],
-      "since_status": "2026-12-10T07:54:54Z"
+      "since_status": "2026-12-11T01:16:21Z"
     },
     "creux_repris_15m:nasdaq": {
       "n": 15,
