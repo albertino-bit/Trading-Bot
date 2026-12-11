@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:16:28.091003+01:00",
+  "updated_at": "2026-12-11T12:28:50.335201+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [],
   "by_hour_local": {
@@ -3134,7 +3134,7 @@
     },
     "variants_z": 2.75,
     "promoted_variants": [],
-    "updated_at": "2026-12-10T10:16:06.243521+00:00",
+    "updated_at": "2026-12-11T11:28:50.089367+00:00",
     "context": {
       "n": 1020,
       "features": {
